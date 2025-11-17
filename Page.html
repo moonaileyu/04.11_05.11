@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page</title>
+
+    <style>
+        @font-face 
+        {
+            font-family: Montserrat;
+            src: url(Montserrat.ttf);
+        }
+
+        body 
+        {
+            margin: 0;
+            background: rgb(235, 220, 199);
+            color: rgb(76, 59, 42);
+            font-family: Montserrat;
+        }
+
+        .wrapper 
+        {
+            width: 90%;
+            max-width: 1280px;
+            margin: 20px auto;
+            background: rgb(242, 230, 213);
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        header 
+        {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .logo 
+        {
+            width: 100px;        
+            height: 40px;        
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo img 
+        {
+            max-width: 120%;
+            object-fit: contain;
+        }
+
+        .search 
+        {
+            flex-grow: 1;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .search input 
+        {
+            width: 250px;
+            max-width: 100%;
+            padding: 8px;
+            background: rgb(235, 220, 199);
+            border: 1px solid rgb(203, 184, 154);
+        }
+
+        nav ul 
+        {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            padding: 0;
+            border-top: 1px solid rgb(203, 184, 154);
+            border-bottom: 1px solid rgb(203, 184, 154);
+            padding: 12px 0;
+            margin: 0 0 20px 0;
+        }
+
+        nav li 
+        {
+            cursor: pointer;
+        }
+
+        .content 
+        {
+            display: flex;
+            gap: 20px;
+        }
+
+        .left 
+        {
+            flex: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .main-block 
+        {
+            padding: 15px;
+            border: 1px solid rgb(203, 184, 154);
+        }
+
+        .img-big 
+        {
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .img-big img
+        {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .right 
+        {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .list-block, .grid-block 
+        {
+            border: 1px solid rgb(203, 184, 154);
+            padding: 15px;
+        }
+
+        .grid 
+        {
+            margin-top: 10px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+        }
+
+        .grid div 
+        {
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .grid img 
+        {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        footer 
+        {
+            margin-top: 30px;
+            font-size: 14px;
+            color: rgb(203, 184, 154);
+        }
+
+        @media (max-width: 1024px) 
+        {
+            .content 
+            {
+                flex-direction: column;
+            }
+
+            .right 
+            {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+
+            .list-block, .grid-block 
+            {
+                flex: 1;
+            }
+        }
+
+        @media (max-width: 768px) 
+        {
+            header 
+            {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            nav ul 
+            {
+                flex-direction: column;
+            }
+
+            .right 
+            {
+                flex-direction: column;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <header>
+            <div class="logo"><img src="logo.png"></div>
+            <div class="search">
+                <input type="text" placeholder="Search">
+            </div>
+        </header>
+
+        <nav>
+            <ul>
+                <li>HOME</li>
+                <li>ABOUT</li>
+                <li>GALLERY</li>
+                <li>CONTACT</li>
+            </ul>
+        </nav>
+
+        <div class="content">
+
+            <div class="left">
+                <div class="main-block">
+                    <h3>For People Who Take Their Coffee Seriously</h3>
+                    <div class="img-big"><img src="pic.png"></div>
+
+                    <p>Coffee isn’t just a drink—it's a ritual, a pause, a little moment that sets the tone for your whole day. That’s why we curated a selection of blends, beans, and brewing tools made for people who genuinely care about the taste, the process, and the experience.</p>
+
+                    <p>Whether you’re into bold, dark profiles or smooth, balanced notes, you’ll find roasts that bring out the richness and depth you crave. Every bag comes from small-batch producers who value quality over shortcuts, freshness over mass production, and flavor over trends.</p>
+
+                    <p>Here you can explore everything from classic espresso blends to experimental single-origin beans that reveal new layers with every cup. And to make your brewing routine even better, we offer gear designed to elevate your craft—grinders, filters, kettles, and accessories that feel as good to use as the coffee tastes.</p>
+
+                    <p>We believe good coffee should feel personal. It should match your rhythm, your mornings, and your mood. So take your time, discover new favorites, and build your own perfect ritual.</p>
+
+                    <p><b>Your best cup starts here.</b></p>
+                </div>
+            </div>
+
+            <div class="right">
+                <div class="list-block">
+                    <h4>Shop By Category</h4>
+                    <ul style="list-style: none; padding-left: 0;">
+                        <li>&#9825; Smooth & Balanced</li>
+                        <li>&#9825; Rich & Dark</li>
+                        <li>&#9825; Fruity & Bright</li>
+                        <li>&#9825; Accessories & Gear</li>
+                        <li>&#9825; New Arrivals</li>
+                    </ul>
+                </div>
+
+                <div class="grid-block">
+                    <h4>Explore Our Collection</h4>
+
+                    <div class="grid">
+                        <div><img src="1.jpg" alt=""></div>
+                        <div><img src="5.jpg" alt=""></div>
+                        <div><img src="2.jpg" alt=""></div>
+                        <div><img src="3.jpg" alt=""></div>
+                        <div><img src="6.jpg" alt=""></div>
+                        <div><img src="4.jpg" alt=""></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <footer>
+            Copyright 2025
+        </footer>
+
+    </div>
+
+</body>
+</html>
